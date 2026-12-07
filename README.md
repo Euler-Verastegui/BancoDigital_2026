@@ -73,7 +73,7 @@ git remote add origin url
 git remote -v
 git push origin main
 ```
-## 👨‍🏫 Autor
+## 👨‍🏫 Autor ✅
 
 Proyecto desarrollado aplicando conceptos de Big Data, Python y bases de datos NoSQL.
 Leonard Euler Verástegui De La Cruz
